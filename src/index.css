@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --color-medical-50: #f0f7ff;
+  --color-medical-100: #e0effe;
+  --color-medical-200: #bae0fd;
+  --color-medical-300: #7cc5fb;
+  --color-medical-400: #36a6f9;
+  --color-medical-500: #0056b3;
+  --color-medical-600: #024da1;
+  --color-medical-700: #03408a;
+  --color-medical-800: #073672;
+  --color-medical-900: #0b2d5c;
+
+  --color-brandTeal-50: #effef9;
+  --color-brandTeal-100: #cbfef0;
+  --color-brandTeal-200: #98fce2;
+  --color-brandTeal-300: #5df5d1;
+  --color-brandTeal-400: #20c997;
+  --color-brandTeal-500: #16ad80;
+  --color-brandTeal-600: #0f8a67;
+  --color-brandTeal-700: #116e54;
+
+  --animate-pulse-slow: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  scroll-behavior: smooth;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
